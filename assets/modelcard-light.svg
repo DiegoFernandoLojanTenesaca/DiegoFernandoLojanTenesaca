@@ -81,6 +81,6 @@
 <text x="922.0" y="304.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11" text-anchor="end">pgvector · HNSW</text>
 </g>
 <text x="600.0" y="350.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11">contribuciones, último año</text>
-<text x="936.0" y="350.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">1284</text>
-<polyline points="600.0,401.9 630.5,399.5 661.1,390.9 691.6,385.6 722.2,381.3 752.7,386.7 783.3,387.7 813.8,395.1 844.4,394.5 874.9,381.3 905.5,386.3 936.0,362.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="936.0" y="350.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700" text-anchor="end">1305</text>
+<polyline points="600.0,401.9 630.5,399.6 661.1,391.7 691.6,386.7 722.2,382.7 752.7,387.7 783.3,388.7 813.8,395.5 844.4,395.0 874.9,382.7 905.5,387.3 936.0,362.0" fill="none" stroke="#111111" stroke-width="1.6" stroke-linejoin="round"/>
 </svg>
