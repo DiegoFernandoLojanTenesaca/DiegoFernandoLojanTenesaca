@@ -69,8 +69,9 @@
 <text x="399.5" y="58.0" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="9" text-anchor="middle">325</text>
 <text x="399.5" y="260.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="middle">nov</text>
 <g class="bar" style="animation-delay:0.55s">
-<rect x="423.1" y="209.1" width="20.2" height="34.9" rx="2" fill="#A3A3A3"/>
+<rect x="423.1" y="205.2" width="20.2" height="38.8" rx="2" fill="#A3A3A3"/>
+<rect x="423.1" y="180.3" width="20.2" height="24.9" rx="2" fill="#FFFFFF"/>
 </g>
-<text x="433.2" y="203.1" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="9" text-anchor="middle">63</text>
+<text x="433.2" y="174.3" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="9" text-anchor="middle">115</text>
 <text x="433.2" y="260.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="middle">dic</text>
 </svg>
