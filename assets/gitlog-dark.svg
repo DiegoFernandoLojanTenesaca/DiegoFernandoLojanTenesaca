@@ -4,51 +4,51 @@
 <text x="20.0" y="30.0" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700">git log --all --oneline --author=diego -8</text>
 <text x="940.0" y="30.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="end">últimos commits públicos</text>
 <g class="l" style="animation-delay:0.20s">
-<text x="24.0" y="66.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">47659c6</text>
-<text x="96.0" y="66.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv)</text>
-<text x="268" y="66" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#FFFFFF" font-weight="700">feat:</tspan><tspan fill="#F5F5F5"> cleanyourtv wallpapers next to the executable</tspan></text>
-<text x="936.0" y="66.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-08</text>
+<text x="24.0" y="66.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">e492fdb</text>
+<text x="96.0" y="66.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
+<text x="268" y="66" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> made with slint</tspan></text>
+<text x="936.0" y="66.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-09</text>
 </g>
 <g class="l" style="animation-delay:0.29s">
-<text x="24.0" y="90.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">d488e31</text>
-<text x="96.0" y="90.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv)</text>
-<text x="268" y="90" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#FFFFFF" font-weight="700">feat:</tspan><tspan fill="#F5F5F5"> ruxer theme with accents and seven more themes</tspan></text>
-<text x="936.0" y="90.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-08</text>
+<text x="24.0" y="90.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">8023b58</text>
+<text x="96.0" y="90.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
+<text x="268" y="90" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> made with slint badge</tspan></text>
+<text x="936.0" y="90.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-09</text>
 </g>
 <g class="l" style="animation-delay:0.38s">
-<text x="24.0" y="114.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">67ca888</text>
-<text x="96.0" y="114.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv)</text>
-<text x="268" y="114" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> themes plan</tspan></text>
-<text x="936.0" y="114.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-08</text>
+<text x="24.0" y="114.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">738e89f</text>
+<text x="96.0" y="114.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
+<text x="268" y="114" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> readme</tspan></text>
+<text x="936.0" y="114.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-09</text>
 </g>
 <g class="l" style="animation-delay:0.47s">
-<text x="24.0" y="138.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">76a2fd6</text>
-<text x="96.0" y="138.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv)</text>
-<text x="268" y="138" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> interface redesign design</tspan></text>
-<text x="936.0" y="138.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-08</text>
+<text x="24.0" y="138.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">76f8495</text>
+<text x="96.0" y="138.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(mythborn)</text>
+<text x="268" y="138" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#8C8C8C" font-weight="700">chore:</tspan><tspan fill="#F5F5F5"> version 1.1.2</tspan></text>
+<text x="936.0" y="138.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-11-26</text>
 </g>
 <g class="l" style="animation-delay:0.56s">
-<text x="24.0" y="162.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">06cbd19</text>
-<text x="96.0" y="162.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv)</text>
-<text x="268" y="162" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#737373" font-weight="700">fix:</tspan><tspan fill="#F5F5F5"> home rail images and selected tile</tspan></text>
-<text x="936.0" y="162.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-08</text>
+<text x="24.0" y="162.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">10c09fb</text>
+<text x="96.0" y="162.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(wyrmwing)</text>
+<text x="268" y="162" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> readme with sections and badges</tspan></text>
+<text x="936.0" y="162.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-11-25</text>
 </g>
 <g class="l" style="animation-delay:0.65s">
-<text x="24.0" y="186.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">76f8495</text>
-<text x="96.0" y="186.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(mythborn)</text>
-<text x="268" y="186" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#8C8C8C" font-weight="700">chore:</tspan><tspan fill="#F5F5F5"> version 1.1.2</tspan></text>
-<text x="936.0" y="186.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-11-26</text>
+<text x="24.0" y="186.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">d089e18</text>
+<text x="96.0" y="186.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(saddlehud)</text>
+<text x="268" y="186" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> readme with sections and badges</tspan></text>
+<text x="936.0" y="186.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-11-25</text>
 </g>
 <g class="l" style="animation-delay:0.74s">
-<text x="24.0" y="210.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">10c09fb</text>
+<text x="24.0" y="210.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">b244f19</text>
 <text x="96.0" y="210.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(wyrmwing)</text>
-<text x="268" y="210" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> readme with sections and badges</tspan></text>
+<text x="268" y="210" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> fix modrinth badge</tspan></text>
 <text x="936.0" y="210.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-11-25</text>
 </g>
 <g class="l" style="animation-delay:0.83s">
-<text x="24.0" y="234.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">d089e18</text>
+<text x="24.0" y="234.0" fill="#D9D9D9" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">c2efd66</text>
 <text x="96.0" y="234.0" fill="#A3A3A3" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(saddlehud)</text>
-<text x="268" y="234" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> readme with sections and badges</tspan></text>
+<text x="268" y="234" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#A3A3A3" font-weight="700">docs:</tspan><tspan fill="#F5F5F5"> fix modrinth badge</tspan></text>
 <text x="936.0" y="234.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-11-25</text>
 </g>
 <text x="24.0" y="258.0" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700">❯</text>
