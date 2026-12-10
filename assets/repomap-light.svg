@@ -3,84 +3,84 @@
 <rect width="960" height="500" rx="14" fill="#FFFFFF" stroke="#D4D4D4"/>
 <text x="20.0" y="30.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700">python mapa_repos.py</text>
 <text x="940.0" y="30.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="end">TF-IDF + SVD + t-SNE · k-means k=4 · 47 repos</text>
-<circle class="ring" cx="125.5" cy="438.0" r="6" fill="none" stroke="#3A3A3A"/>
-<polygon class="p" style="animation-delay:0.00s" fill-opacity=".9" points="125.5,433.2 129.9,441.2 121.1,441.2" fill="#3A3A3A"/>
-<circle class="ring" cx="95.0" cy="433.9" r="6" fill="none" stroke="#3A3A3A"/>
-<polygon class="p" style="animation-delay:0.02s" fill-opacity=".9" points="95.0,429.1 99.4,437.1 90.6,437.1" fill="#3A3A3A"/>
-<circle class="ring" cx="106.0" cy="459.9" r="6" fill="none" stroke="#3A3A3A"/>
-<polygon class="p" style="animation-delay:0.04s" fill-opacity=".9" points="106.0,455.1 110.4,463.1 101.6,463.1" fill="#3A3A3A"/>
-<circle class="ring" cx="383.1" cy="387.7" r="6" fill="none" stroke="#111111"/>
-<circle class="p" style="animation-delay:0.06s" fill-opacity=".9" cx="383.1" cy="387.7" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.08s" fill-opacity=".9" cx="406.9" cy="217.7" r="6.4" fill="#111111"/>
-<circle class="p" style="animation-delay:0.10s" fill-opacity=".9" cx="155.9" cy="210.5" r="5.5" fill="#111111"/>
-<circle class="p" style="animation-delay:0.12s" fill-opacity=".9" cx="79.6" cy="296.8" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.14s" fill-opacity=".9" points="355.7,355.3 360.1,360.3 355.7,365.3 351.3,360.3" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.16s" fill-opacity=".9" cx="271.3" cy="433.3" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.18s" fill-opacity=".9" points="640.6,299.0 645.0,304.0 640.6,309.0 636.2,304.0" fill="#9A9A9A"/>
-<polygon class="p" style="animation-delay:0.20s" fill-opacity=".9" points="660.0,282.5 664.4,287.5 660.0,292.5 655.6,287.5" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.22s" fill-opacity=".9" cx="226.1" cy="214.5" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.24s" fill-opacity=".9" cx="289.7" cy="250.4" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.26s" fill-opacity=".9" cx="256.9" cy="232.1" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.28s" fill-opacity=".9" cx="284.9" cy="224.2" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.30s" fill-opacity=".9" points="249.2,339.0 253.6,344.0 249.2,349.0 244.8,344.0" fill="#9A9A9A"/>
-<polygon class="p" style="animation-delay:0.32s" fill-opacity=".9" points="639.4,350.0 643.8,355.0 639.4,360.0 635.0,355.0" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.34s" fill-opacity=".9" cx="281.5" cy="462.7" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.36s" fill-opacity=".9" points="654.6,329.2 659.0,334.2 654.6,339.2 650.2,334.2" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.38s" fill-opacity=".9" cx="381.0" cy="410.5" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.40s" fill-opacity=".9" cx="377.6" cy="208.2" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.42s" fill-opacity=".9" points="444.8,108.3 449.2,113.3 444.8,118.3 440.4,113.3" fill="#9A9A9A"/>
-<polygon class="p" style="animation-delay:0.44s" fill-opacity=".9" points="326.5,349.6 330.9,354.6 326.5,359.6 322.1,354.6" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.46s" fill-opacity=".9" cx="255.2" cy="464.0" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.48s" fill-opacity=".9" points="230.3,324.1 234.7,329.1 230.3,334.1 225.9,329.1" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.50s" fill-opacity=".9" cx="72.6" cy="269.5" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.52s" fill-opacity=".9" points="279.2,310.1 283.6,315.1 279.2,320.1 274.8,315.1" fill="#9A9A9A"/>
-<circle class="p" style="animation-delay:0.54s" fill-opacity=".9" cx="50.0" cy="288.1" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.56s" fill-opacity=".9" cx="355.2" cy="297.4" r="4.0" fill="#111111"/>
-<rect class="p" style="animation-delay:0.58s" fill-opacity=".9" x="455.5" y="288.7" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<circle class="p" style="animation-delay:0.60s" fill-opacity=".9" cx="169.5" cy="228.8" r="4.0" fill="#111111"/>
-<circle class="p" style="animation-delay:0.62s" fill-opacity=".9" cx="395.5" cy="240.1" r="4.0" fill="#111111"/>
-<rect class="p" style="animation-delay:0.64s" fill-opacity=".9" x="523.7" y="200.6" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<polygon class="p" style="animation-delay:0.66s" fill-opacity=".9" points="507.3,381.4 511.7,389.4 502.9,389.4" fill="#3A3A3A"/>
-<rect class="p" style="animation-delay:0.68s" fill-opacity=".9" x="553.4" y="196.6" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<rect class="p" style="animation-delay:0.70s" fill-opacity=".9" x="485.0" y="297.1" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<rect class="p" style="animation-delay:0.72s" fill-opacity=".9" x="310.4" y="110.6" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<rect class="p" style="animation-delay:0.74s" fill-opacity=".9" x="226.9" y="70.0" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<rect class="p" style="animation-delay:0.76s" fill-opacity=".9" x="214.7" y="88.7" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<circle class="p" style="animation-delay:0.78s" fill-opacity=".9" cx="451.1" cy="268.2" r="4.0" fill="#111111"/>
-<polygon class="p" style="animation-delay:0.80s" fill-opacity=".9" points="496.8,346.0 501.2,354.0 492.4,354.0" fill="#3A3A3A"/>
-<rect class="p" style="animation-delay:0.82s" fill-opacity=".9" x="461.8" y="122.2" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<rect class="p" style="animation-delay:0.84s" fill-opacity=".9" x="338.1" y="92.0" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<rect class="p" style="animation-delay:0.86s" fill-opacity=".9" x="311.4" y="82.3" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<polygon class="p" style="animation-delay:0.88s" fill-opacity=".9" points="519.6,411.4 524.0,419.4 515.2,419.4" fill="#3A3A3A"/>
-<rect class="p" style="animation-delay:0.90s" fill-opacity=".9" x="540.5" y="172.4" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
-<polygon class="p" style="animation-delay:0.92s" fill-opacity=".9" points="492.5,410.6 496.9,418.6 488.1,418.6" fill="#3A3A3A"/>
-<text x="133.5" y="440.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">mythborn</text>
-<text x="31.0" y="435.9" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">saddlehud</text>
-<text x="114.0" y="461.9" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">wyrmwing</text>
-<text x="391.1" y="389.7" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ruxer-tv-releases</text>
-<text x="30.3" y="212.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">MachineLearning_Hub</text>
-<text x="87.6" y="298.8" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">stress-dictionary-label…</text>
-<text x="363.7" y="362.3" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">xyra</text>
-<text x="279.3" y="435.3" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">DiegoFernandoLojanTenes…</text>
-<text x="564.6" y="306.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">indaga-mods</text>
-<text x="596.0" y="289.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ordo-mail</text>
-<text x="234.1" y="216.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">yapa</text>
-<text x="297.7" y="252.4" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">riski</text>
-<text x="180.9" y="234.1" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">riksi-radar</text>
-<text x="292.9" y="226.2" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">yachaq</text>
-<text x="257.2" y="346.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">indaga-agentOS</text>
-<text x="551.4" y="357.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">claude_cookie</text>
-<text x="289.5" y="464.7" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">LeaderGym</text>
-<text x="524.6" y="336.2" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">claude-session-guard</text>
-<text x="389.0" y="412.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ocr-inventario</text>
-<text x="452.8" y="115.3" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">BugOpoly</text>
-<text x="100.3" y="331.1" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">orbyn-lead-qualifier</text>
-<text x="80.6" y="271.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">TIC_Analisis_Sentimient…</text>
+<circle class="ring" cx="95.1" cy="464.0" r="6" fill="none" stroke="#3A3A3A"/>
+<polygon class="p" style="animation-delay:0.00s" fill-opacity=".9" points="95.1,459.2 99.5,467.2 90.7,467.2" fill="#3A3A3A"/>
+<circle class="ring" cx="83.4" cy="440.6" r="6" fill="none" stroke="#3A3A3A"/>
+<polygon class="p" style="animation-delay:0.02s" fill-opacity=".9" points="83.4,435.8 87.8,443.8 79.0,443.8" fill="#3A3A3A"/>
+<circle class="ring" cx="56.3" cy="458.7" r="6" fill="none" stroke="#3A3A3A"/>
+<polygon class="p" style="animation-delay:0.04s" fill-opacity=".9" points="56.3,453.9 60.7,461.9 51.9,461.9" fill="#3A3A3A"/>
+<circle class="ring" cx="360.0" cy="348.3" r="6" fill="none" stroke="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.06s" fill-opacity=".9" points="360.0,343.3 364.4,348.3 360.0,353.3 355.6,348.3" fill="#9A9A9A"/>
+<circle class="p" style="animation-delay:0.08s" fill-opacity=".9" cx="308.3" cy="260.6" r="6.4" fill="#111111"/>
+<circle class="p" style="animation-delay:0.10s" fill-opacity=".9" cx="657.7" cy="259.3" r="5.5" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.12s" fill-opacity=".9" points="269.7,95.8 274.1,100.8 269.7,105.8 265.3,100.8" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.14s" fill-opacity=".9" points="384.1,358.8 388.5,363.8 384.1,368.8 379.7,363.8" fill="#9A9A9A"/>
+<circle class="p" style="animation-delay:0.16s" fill-opacity=".9" cx="618.7" cy="363.4" r="4.0" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.18s" fill-opacity=".9" points="402.7,72.9 407.1,77.9 402.7,82.9 398.3,77.9" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.20s" fill-opacity=".9" points="396.8,95.2 401.2,100.2 396.8,105.2 392.4,100.2" fill="#9A9A9A"/>
+<circle class="p" style="animation-delay:0.22s" fill-opacity=".9" cx="563.4" cy="272.5" r="4.0" fill="#111111"/>
+<circle class="p" style="animation-delay:0.24s" fill-opacity=".9" cx="477.7" cy="294.9" r="4.0" fill="#111111"/>
+<circle class="p" style="animation-delay:0.26s" fill-opacity=".9" cx="525.5" cy="292.0" r="4.0" fill="#111111"/>
+<circle class="p" style="animation-delay:0.28s" fill-opacity=".9" cx="510.8" cy="312.9" r="4.0" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.30s" fill-opacity=".9" points="469.6,417.8 474.0,422.8 469.6,427.8 465.2,422.8" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.32s" fill-opacity=".9" points="473.7,69.0 478.1,74.0 473.7,79.0 469.3,74.0" fill="#9A9A9A"/>
+<circle class="p" style="animation-delay:0.34s" fill-opacity=".9" cx="660.0" cy="372.6" r="4.0" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.36s" fill-opacity=".9" points="443.9,83.4 448.3,88.4 443.9,93.4 439.5,88.4" fill="#9A9A9A"/>
+<circle class="p" style="animation-delay:0.38s" fill-opacity=".9" cx="355.7" cy="315.3" r="4.0" fill="#111111"/>
+<circle class="p" style="animation-delay:0.40s" fill-opacity=".9" cx="323.8" cy="286.8" r="4.0" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.42s" fill-opacity=".9" points="50.0,330.4 54.4,335.4 50.0,340.4 45.6,335.4" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.44s" fill-opacity=".9" points="431.4,367.0 435.8,372.0 431.4,377.0 427.0,372.0" fill="#9A9A9A"/>
+<circle class="p" style="animation-delay:0.46s" fill-opacity=".9" cx="642.6" cy="390.5" r="4.0" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.48s" fill-opacity=".9" points="501.2,417.2 505.6,422.2 501.2,427.2 496.8,422.2" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.50s" fill-opacity=".9" points="242.9,114.4 247.3,119.4 242.9,124.4 238.5,119.4" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.52s" fill-opacity=".9" points="477.2,366.1 481.6,371.1 477.2,376.1 472.8,371.1" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.54s" fill-opacity=".9" points="230.9,91.0 235.3,96.0 230.9,101.0 226.5,96.0" fill="#9A9A9A"/>
+<polygon class="p" style="animation-delay:0.56s" fill-opacity=".9" points="403.4,271.4 407.8,276.4 403.4,281.4 399.0,276.4" fill="#9A9A9A"/>
+<rect class="p" style="animation-delay:0.58s" fill-opacity=".9" x="365.0" y="199.5" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<circle class="p" style="animation-delay:0.60s" fill-opacity=".9" cx="631.4" cy="270.2" r="4.0" fill="#111111"/>
+<circle class="p" style="animation-delay:0.62s" fill-opacity=".9" cx="281.2" cy="248.6" r="4.0" fill="#111111"/>
+<rect class="p" style="animation-delay:0.64s" fill-opacity=".9" x="134.9" y="226.6" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<polygon class="p" style="animation-delay:0.66s" fill-opacity=".9" points="235.0,405.7 239.4,413.7 230.6,413.7" fill="#3A3A3A"/>
+<rect class="p" style="animation-delay:0.68s" fill-opacity=".9" x="100.9" y="237.7" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<rect class="p" style="animation-delay:0.70s" fill-opacity=".9" x="405.1" y="203.3" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<rect class="p" style="animation-delay:0.72s" fill-opacity=".9" x="527.7" y="200.2" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<rect class="p" style="animation-delay:0.74s" fill-opacity=".9" x="194.0" y="294.7" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<rect class="p" style="animation-delay:0.76s" fill-opacity=".9" x="183.0" y="313.0" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<circle class="p" style="animation-delay:0.78s" fill-opacity=".9" cx="339.6" cy="217.8" r="4.0" fill="#111111"/>
+<polygon class="p" style="animation-delay:0.80s" fill-opacity=".9" points="230.9,379.5 235.3,387.5 226.5,387.5" fill="#3A3A3A"/>
+<rect class="p" style="animation-delay:0.82s" fill-opacity=".9" x="54.4" y="311.8" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<rect class="p" style="animation-delay:0.84s" fill-opacity=".9" x="530.2" y="171.9" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<rect class="p" style="animation-delay:0.86s" fill-opacity=".9" x="560.1" y="183.6" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<polygon class="p" style="animation-delay:0.88s" fill-opacity=".9" points="198.4,425.1 202.8,433.1 194.0,433.1" fill="#3A3A3A"/>
+<rect class="p" style="animation-delay:0.90s" fill-opacity=".9" x="95.6" y="213.6" width="8.0" height="8.0" rx="1.5" fill="#6B6B6B"/>
+<polygon class="p" style="animation-delay:0.92s" fill-opacity=".9" points="198.4,425.1 202.8,433.1 194.0,433.1" fill="#3A3A3A"/>
+<text x="103.1" y="466.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">mythborn</text>
+<text x="91.4" y="442.6" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">saddlehud</text>
+<text x="368.0" y="350.3" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ruxer-tv-releases</text>
+<text x="318.7" y="262.6" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">Vosk_ReconocimientoDeVoz</text>
+<text x="532.1" y="261.3" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">MachineLearning_Hub</text>
+<text x="392.1" y="365.8" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">xyra</text>
+<text x="326.7" y="79.9" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">indaga-mods</text>
+<text x="332.8" y="102.2" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ordo-mail</text>
+<text x="571.4" y="274.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">yapa</text>
+<text x="485.7" y="296.9" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">riski</text>
+<text x="533.5" y="294.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">riksi-radar</text>
+<text x="518.8" y="314.9" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">yachaq</text>
+<text x="375.6" y="424.8" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">indaga-agentOS</text>
+<text x="481.7" y="76.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">claude_cookie</text>
+<text x="451.9" y="90.4" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">claude-session-guard</text>
+<text x="363.7" y="317.3" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ocr-inventario</text>
+<text x="169.8" y="288.8" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">Local-Face-Recognition-…</text>
+<text x="58.0" y="337.4" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">BugOpoly</text>
+<text x="439.4" y="374.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ADBox</text>
+<text x="542.6" y="392.5" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">optica-martinez</text>
+<text x="509.2" y="424.2" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">orbyn-lead-qualifier</text>
+<text x="250.9" y="121.4" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">TIC_Analisis_Sentimient…</text>
 <path d="M670 70V470" stroke="#D4D4D4"/>
 <text x="690.0" y="92.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11" font-weight="700">clusters (k-means)</text>
 <circle  cx="696.0" cy="118.0" r="6.0" fill="#111111"/>
-<text x="712.0" y="122.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12">c0 · datos e ia</text>
-<text x="712.0" y="136.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">19 repos</text>
+<text x="712.0" y="122.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12">c0 · datos y aplicaciones</text>
+<text x="712.0" y="136.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">14 repos</text>
 <rect  x="690.0" y="146.0" width="12.0" height="12.0" rx="1.5" fill="#6B6B6B"/>
 <text x="712.0" y="156.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12">c1 · apps web</text>
 <text x="712.0" y="170.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">11 repos</text>
@@ -88,8 +88,8 @@
 <text x="712.0" y="190.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12">c2 · juegos y java</text>
 <text x="712.0" y="204.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">7 repos</text>
 <polygon  points="696.0,212.5 702.6,220.0 696.0,227.5 689.4,220.0" fill="#9A9A9A"/>
-<text x="712.0" y="224.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12">c3 · agentes de ia</text>
-<text x="712.0" y="238.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">10 repos</text>
+<text x="712.0" y="224.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12">c3 · ia y agentes</text>
+<text x="712.0" y="238.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">15 repos</text>
 <circle cx="696" cy="260" r="6" fill="none" stroke="#6E6E6E"/>
 <text x="712.0" y="264.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11">commits este mes</text>
 <text x="690.0" y="290.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="11">tamaño = estrellas</text>
