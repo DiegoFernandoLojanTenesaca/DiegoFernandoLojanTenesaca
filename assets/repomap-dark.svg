@@ -5,10 +5,10 @@
 <text x="940.0" y="30.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="end">TF-IDF + SVD + t-SNE · k-means k=4 · 47 repos</text>
 <circle class="ring" cx="95.1" cy="464.0" r="6" fill="none" stroke="#D9D9D9"/>
 <polygon class="p" style="animation-delay:0.00s" fill-opacity=".9" points="95.1,459.2 99.5,467.2 90.7,467.2" fill="#D9D9D9"/>
-<circle class="ring" cx="83.4" cy="440.6" r="6" fill="none" stroke="#D9D9D9"/>
-<polygon class="p" style="animation-delay:0.02s" fill-opacity=".9" points="83.4,435.8 87.8,443.8 79.0,443.8" fill="#D9D9D9"/>
 <circle class="ring" cx="56.3" cy="458.7" r="6" fill="none" stroke="#D9D9D9"/>
-<polygon class="p" style="animation-delay:0.04s" fill-opacity=".9" points="56.3,453.9 60.7,461.9 51.9,461.9" fill="#D9D9D9"/>
+<polygon class="p" style="animation-delay:0.02s" fill-opacity=".9" points="56.3,453.9 60.7,461.9 51.9,461.9" fill="#D9D9D9"/>
+<circle class="ring" cx="83.4" cy="440.6" r="6" fill="none" stroke="#D9D9D9"/>
+<polygon class="p" style="animation-delay:0.04s" fill-opacity=".9" points="83.4,435.8 87.8,443.8 79.0,443.8" fill="#D9D9D9"/>
 <circle class="ring" cx="360.0" cy="348.3" r="6" fill="none" stroke="#737373"/>
 <polygon class="p" style="animation-delay:0.06s" fill-opacity=".9" points="360.0,343.3 364.4,348.3 360.0,353.3 355.6,348.3" fill="#737373"/>
 <circle class="p" style="animation-delay:0.08s" fill-opacity=".9" cx="308.3" cy="260.6" r="6.4" fill="#FFFFFF"/>
