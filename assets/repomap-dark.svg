@@ -5,14 +5,14 @@
 <text x="940.0" y="30.0" fill="#8C8C8C" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="end">TF-IDF + SVD + t-SNE · k-means k=4 · 47 repos</text>
 <circle class="ring" cx="501.1" cy="224.3" r="6" fill="none" stroke="#737373"/>
 <polygon class="p" style="animation-delay:0.00s" fill-opacity=".9" points="501.1,219.3 505.5,224.3 501.1,229.3 496.7,224.3" fill="#737373"/>
+<circle class="p" style="animation-delay:0.02s" fill-opacity=".9" cx="448.9" cy="324.6" r="6.4" fill="#FFFFFF"/>
+<circle class="p" style="animation-delay:0.04s" fill-opacity=".9" cx="278.8" cy="173.6" r="5.5" fill="#FFFFFF"/>
 <circle class="ring" cx="465.6" cy="442.7" r="6" fill="none" stroke="#D9D9D9"/>
-<polygon class="p" style="animation-delay:0.02s" fill-opacity=".9" points="465.6,437.9 470.0,445.9 461.2,445.9" fill="#D9D9D9"/>
+<polygon class="p" style="animation-delay:0.06s" fill-opacity=".9" points="465.6,437.9 470.0,445.9 461.2,445.9" fill="#D9D9D9"/>
 <circle class="ring" cx="503.9" cy="453.0" r="6" fill="none" stroke="#D9D9D9"/>
-<polygon class="p" style="animation-delay:0.04s" fill-opacity=".9" points="503.9,448.2 508.3,456.2 499.5,456.2" fill="#D9D9D9"/>
+<polygon class="p" style="animation-delay:0.08s" fill-opacity=".9" points="503.9,448.2 508.3,456.2 499.5,456.2" fill="#D9D9D9"/>
 <circle class="ring" cx="466.2" cy="464.0" r="6" fill="none" stroke="#D9D9D9"/>
-<polygon class="p" style="animation-delay:0.06s" fill-opacity=".9" points="466.2,459.2 470.6,467.2 461.8,467.2" fill="#D9D9D9"/>
-<circle class="p" style="animation-delay:0.08s" fill-opacity=".9" cx="448.9" cy="324.6" r="6.4" fill="#FFFFFF"/>
-<circle class="p" style="animation-delay:0.10s" fill-opacity=".9" cx="278.8" cy="173.6" r="5.5" fill="#FFFFFF"/>
+<polygon class="p" style="animation-delay:0.10s" fill-opacity=".9" points="466.2,459.2 470.6,467.2 461.8,467.2" fill="#D9D9D9"/>
 <circle class="p" style="animation-delay:0.12s" fill-opacity=".9" cx="430.6" cy="96.5" r="4.0" fill="#FFFFFF"/>
 <polygon class="p" style="animation-delay:0.14s" fill-opacity=".9" points="503.0,189.9 507.4,194.9 503.0,199.9 498.6,194.9" fill="#737373"/>
 <circle class="p" style="animation-delay:0.16s" fill-opacity=".9" cx="189.4" cy="101.8" r="4.0" fill="#FFFFFF"/>
@@ -55,10 +55,10 @@
 <rect class="p" style="animation-delay:0.90s" fill-opacity=".9" x="78.8" y="70.0" width="8.0" height="8.0" rx="1.5" fill="#A3A3A3"/>
 <polygon class="p" style="animation-delay:0.92s" fill-opacity=".9" points="303.9,442.2 308.3,450.2 299.5,450.2" fill="#D9D9D9"/>
 <text x="389.1" y="226.3" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ruxer-tv-releases</text>
-<text x="473.6" y="444.7" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">mythborn</text>
-<text x="402.2" y="466.0" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">saddlehud</text>
 <text x="459.3" y="326.6" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">Vosk_ReconocimientoDeVoz</text>
 <text x="288.4" y="175.6" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">MachineLearning_Hub</text>
+<text x="473.6" y="444.7" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">mythborn</text>
+<text x="402.2" y="466.0" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">saddlehud</text>
 <text x="438.6" y="98.5" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">stress-dictionary-label…</text>
 <text x="511.0" y="196.9" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">xyra</text>
 <text x="500.8" y="132.4" fill="#F5F5F5" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10">ordo-mail</text>
