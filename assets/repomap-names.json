@@ -88,5 +88,11 @@
   "apps web",
   "juegos y java",
   "agentes y herramientas"
+ ],
+ "ADBox,auxer-releases,claude-session-guard,claude_cookie,indaga-agentOS,indaga-mods,orbyn-lead-qualifier,ordo-mail,pruebas_presto_data_ai,ruxer-tv-releases,xyra|APIGameOfThronesReact,AppStore_Origo,BugOpoly,DiegoFernandoLojanTenesaca.github.io,LeaderGym,PeriodicoDigital_ParaTrabajoSocial,ProyectoFinal_LS_2.0,Proyecto_Servicios,ReactFrontEnd_RegistroBasicoLD,RickyMorty_API-React_WebPack_Babel,Spotify_TailwindCss,SpringBackend_RegistroSimpleLD,devLoTe_MENH,eCommerce_DjangoPostgresql_LD,optica-martinez,presupuestosReactBasic,rutinas-gym-django-vue,yapa|GrupalKruskal,ProyectoFinal_LS_Movil,TIC_Analisis_Sentimientos_SVM_OPTUNA,TheBridge_Jade_LD,ecuador-energy-anomalies,mythborn,saddlehud,stress-dictionary-labels-es,wyrmwing|ClasificacionTablas_Model,Elecciones-ecuador-2025-analisis,Local-Face-Recognition-Kiosko,MachineLearning_Hub,TutoriasSystem,Vosk_ReconocimientoDeVoz,ocr-inventario,riksi-radar,riski,yachaq": [
+  "agentes de ia",
+  "apps web",
+  "juegos y datos",
+  "ciencia de datos"
  ]
 }
