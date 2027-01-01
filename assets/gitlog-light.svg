@@ -4,51 +4,51 @@
 <text x="20.0" y="30.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700">git log --all --oneline --author=diego -8</text>
 <text x="940.0" y="30.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="10" text-anchor="end">últimos commits públicos</text>
 <g class="l" style="animation-delay:0.20s">
-<text x="24.0" y="66.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">c08a37a</text>
+<text x="24.0" y="66.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">fa1001d</text>
 <text x="96.0" y="66.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(auxer-releases)</text>
-<text x="268" y="66" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> spotify playlists and new screenshots</tspan></text>
+<text x="268" y="66" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> pictures and questions about dj mode, shared playlists and th…</tspan></text>
 <text x="936.0" y="66.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-31</text>
 </g>
 <g class="l" style="animation-delay:0.29s">
-<text x="24.0" y="90.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">a1f79da</text>
+<text x="24.0" y="90.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">626f3fd</text>
 <text x="96.0" y="90.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(auxer-releases)</text>
-<text x="268" y="90" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> complete readme in spanish and english</tspan></text>
+<text x="268" y="90" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> what 0.11.0 brings</tspan></text>
 <text x="936.0" y="90.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-31</text>
 </g>
 <g class="l" style="animation-delay:0.38s">
-<text x="24.0" y="114.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">64e767a</text>
+<text x="24.0" y="114.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">100f049</text>
 <text x="96.0" y="114.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(auxer-releases)</text>
-<text x="268" y="114" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> presentation of auxer</tspan></text>
+<text x="268" y="114" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> what 0.10.0 brings</tspan></text>
 <text x="936.0" y="114.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-31</text>
 </g>
 <g class="l" style="animation-delay:0.47s">
-<text x="24.0" y="138.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">05c613e</text>
-<text x="96.0" y="138.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
-<text x="268" y="138" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> runs from android 7 on</tspan></text>
-<text x="936.0" y="138.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-30</text>
+<text x="24.0" y="138.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">c3c721d</text>
+<text x="96.0" y="138.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(xyra)</text>
+<text x="268" y="138" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> the page counts visits and downloads</tspan></text>
+<text x="936.0" y="138.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-31</text>
 </g>
 <g class="l" style="animation-delay:0.56s">
-<text x="24.0" y="162.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">094df4e</text>
-<text x="96.0" y="162.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
-<text x="268" y="162" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> home uses less memory on televisions</tspan></text>
-<text x="936.0" y="162.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-29</text>
+<text x="24.0" y="162.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">5083755</text>
+<text x="96.0" y="162.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(auxer-releases)</text>
+<text x="268" y="162" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> store and playlists from the pc to the phone</tspan></text>
+<text x="936.0" y="162.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-31</text>
 </g>
 <g class="l" style="animation-delay:0.65s">
-<text x="24.0" y="186.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">5245ab7</text>
-<text x="96.0" y="186.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
-<text x="268" y="186" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> backgrounds download when they are seen</tspan></text>
-<text x="936.0" y="186.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-29</text>
+<text x="24.0" y="186.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">94e85cd</text>
+<text x="96.0" y="186.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(auxer-releases)</text>
+<text x="268" y="186" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> shortcuts, widget and offline playback</tspan></text>
+<text x="936.0" y="186.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-31</text>
 </g>
 <g class="l" style="animation-delay:0.74s">
-<text x="24.0" y="210.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">cc9c42a</text>
+<text x="24.0" y="210.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">05c613e</text>
 <text x="96.0" y="210.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
-<text x="268" y="210" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> talkback works from android 12 on</tspan></text>
-<text x="936.0" y="210.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-29</text>
+<text x="268" y="210" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> runs from android 7 on</tspan></text>
+<text x="936.0" y="210.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-30</text>
 </g>
 <g class="l" style="animation-delay:0.83s">
-<text x="24.0" y="234.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">bf4c026</text>
+<text x="24.0" y="234.0" fill="#3A3A3A" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">094df4e</text>
 <text x="96.0" y="234.0" fill="#6B6B6B" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13">(ruxer-tv-releases)</text>
-<text x="268" y="234" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> the app works with a screen reader</tspan></text>
+<text x="268" y="234" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><tspan fill="#6B6B6B" font-weight="700">docs:</tspan><tspan fill="#111111"> home uses less memory on televisions</tspan></text>
 <text x="936.0" y="234.0" fill="#6E6E6E" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" text-anchor="end">2026-12-29</text>
 </g>
 <text x="24.0" y="258.0" fill="#111111" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" font-weight="700">❯</text>
